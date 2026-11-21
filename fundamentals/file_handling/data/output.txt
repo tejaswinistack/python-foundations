@@ -1,0 +1,3 @@
+Python file write
+line2 of file write
+new file data appended
